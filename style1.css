@@ -1,0 +1,360 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0c0a45, #16101f, #2c002a);
+  color: white;
+}
+.container {
+  display: flex;
+  align-items: flex-start;
+}
+header {
+  background-color: rgba(0, 0, 0, 0.573);
+  justify-content: space-between;
+
+  align-items: center;
+  box-shadow: 0 0 5px #26183bf7;
+}
+.container a {
+  color: rgba(255, 255, 255, 1);
+  padding: 5px 15px;
+  text-decoration: none;
+  border-radius: 15px;
+  font-size: 15px;
+}
+.contaeine h2{
+  text-shadow: 0 0 15px #9d4edd;
+}
+.container a:hover {
+  background-color: #160043;
+}
+.logged-in-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 5px 15px;
+  border-radius: 20px;
+}
+
+.user-mini-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-avatar {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nav-username {
+  font-size: 14px;
+  color: white;
+  font-weight: 500;
+}
+
+.nav-logout-btn {
+  background-color: transparent;
+  border: 1px solid #ff4444;
+  color: #ffcccc;
+  padding: 5px 12px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.3s ease;
+}
+
+.nav-logout-btn:hover {
+  background-color: #ff4444;
+  color: white;
+}
+#mobile-menu-wisslenknop {
+  display: none;
+}
+#mobile-menu {
+  display: none;
+  font-size: 24px;
+  padding: 0 20px;
+}
+#mobile {
+  position: absolute;
+  display: none;
+  background-color: #00000083;
+  padding: 10px 30px;
+  border-radius: 8px;
+  border-top: solid #373131;
+  top: 100%;
+  right: 0;
+  z-index: 100;
+}
+#mobile a {
+  text-align: center;
+  padding: 10px 0;
+  color: #fff;
+  border-radius: 10px;
+  display: block;
+}
+#mobile a:hover {
+  background-color: #203147;
+  box-shadow: 0 0 5px #7395b4;
+}
+#mobile-menu-wisslenknop:checked ~ #mobile {
+  display: block;
+}
+#mobile .btn_class {
+  margin: 10px 30px 10px 30px;
+  padding: 10px 15px;
+  width: calc(100% - 60px);
+  border-radius: 10px;
+}
+.menu {
+  background-color: rgba(0, 0, 0, 0.418);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+  box-shadow: 0 0 5px #18333bf7;
+}
+.header-links {
+  font-size: 27px;
+  color: #eee;
+}
+.header-links a {
+  color: rgb(255, 255, 255);
+  font-weight: 600;
+  text-decoration: none;
+}
+.header-links a span {
+  font-size: 27px;
+  color: #d017c7;
+  font-weight: 600;
+
+  text-shadow: 0 0 15px rgba(208, 23, 199, 0.5);
+}
+.btn_class {
+  color: rgba(255, 255, 255, 1);
+  padding: 5px 15px;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 15px;
+  font-size: 15px;
+  background: radial-gradient(
+    circle,
+    rgb(213, 187, 255) 0%,
+    rgb(29, 12, 39) 100%
+  );
+  border: none;
+  box-shadow: 0 0 5px #ffffffb0;
+  transition: all 0.7s ease;
+}
+.btn_class:hover {
+  background: #3e1010;
+  box-shadow: 0 0 5px #ffffff;
+}
+.top-header {
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.418);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 25px;
+  box-shadow: 0 0 5px #18233bf7;
+}
+.button1 {
+  color: rgba(255, 255, 255, 1);
+  padding: 8px 20px;
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 15px;
+  cursor: pointer;
+  background-color: #441592;
+  border: none;
+}
+.main {
+  /* background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(86, 106, 184, 1) 50%,
+    rgba(170, 0, 255, 1) 100%
+  ); */
+  background-image: url(bg2.jpeg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 5px #241c30;
+  border-radius: 0 0 35px 35px;
+}
+.main_btn {
+  padding: 15px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #0c0a45, #441592, #d017c7);
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 0 5px #441592;
+  color: white;
+  opacity: 0.9;
+  transition: all 0.3s;
+}
+.main_btn:hover {
+  opacity: 1;
+  box-shadow: 0 10px 50px #d017c7;
+}
+.main_btn-wrapper :hover {
+  opacity: 0.75;
+}
+.contaeine {
+  text-align: center;
+  font-size: 25px;
+  background-color: #00000092;
+  padding: 10px;
+  width: 100%;
+  border-radius: 0 0 20px 20px;
+  margin: 0;
+}
+.contaeine h1 {
+  margin-top: 200px;
+
+  color: #d017c7;
+  font-weight: 600;
+
+  text-shadow: 0 0 15px rgba(208, 23, 199, 0.5);
+}
+.contaeine span {
+  color: white;
+}
+.contaeine button {
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+.trending-container {
+  padding: 25px 50px;
+}
+.trending-container span {
+  color: #eee;
+  text-transform: uppercase;
+  size: 14px;
+}
+.trendingHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.trendingHeader h1 {
+  margin-top: 0;
+}
+.trending-cards {
+  display: flex;
+  gap: 100px;
+}
+.card-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 20px 20px 0 0;
+  display: block;
+}
+.card {
+  width: 268px;
+  background-color: #000000;
+  border-radius: 25px;
+  transition: all 0.7s ease;
+}
+.card:hover {
+  border-radius: 25px;
+  box-shadow: 0 0 5px #ffffff44, 0 0 25px rgba(255, 255, 255, 0.268),
+    0 0 50px rgba(255, 255, 255, 0.268), 0 0 200px rgba(255, 255, 255, 0.268);
+  transform: translateY(-5px);
+}
+.card-info {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 25px;
+  align-items: center;
+}
+.btn-icon {
+  background: #9d4edd;
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+}
+.btn-icon:hover {
+  color: #ff5400;
+}
+.cart-badge {
+  background-color: red;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 5px;
+  font-size: 10px;
+  vertical-align: top;
+  margin-left: -5px;
+}
+.icon {
+  color: #0011ff;
+  font-size: 20px;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+@media (max-width: 1200px) {
+  .container {
+    display: none;
+  }
+
+  #mobile-menu {
+    display: block;
+  }
+
+  .trending-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin: 0 auto;
+  }
+ 
+}
+
+@media (max-width: 650px) {
+  .header-links a span,
+  .header-links {
+    font-size: 22px;
+  }
+
+  .contaeine {
+    height: 100%;
+  }
+
+  /* De Kaarten sectie */
+  .trending-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    margin: 0;
+  }
+
+  .card {
+    max-width: 90%;
+  }
+
+}

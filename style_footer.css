@@ -1,0 +1,184 @@
+    * {
+        box-sizing: border-box;
+    }
+
+    .footer {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .main-footer {
+        margin-top: 100px; /* Iets minder extreem dan 200px */
+        width: 100%;
+        background: linear-gradient(180deg, #0a0e17 0%, #1a0b2e 100%);
+        color: #b0b0b0; /* Zachter wit voor de tekst */
+        font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 0.95rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        position: relative;
+    }
+
+    /* Container voor de inhoud */
+    .sec-footer {
+        display: flex;
+        justify-content: space-between; /* Verdeelt de ruimte netjes */
+        align-items: flex-start;
+        flex-wrap: wrap;
+        max-width: 1200px; /* Zorgt dat het niet te breed wordt op grote schermen */
+        margin: 0 auto;
+        padding: 60px 20px;
+        gap: 40px;
+    }
+
+    /* --- Kolommen --- */
+    .footer-left, .footermiddle, .footer-right {
+        flex: 1;
+        min-width: 250px;
+    }
+
+    /* --- Logo Stijl --- */
+    .footer-left h3 {
+        margin-top: 0;
+        font-size: 1.8rem;
+        letter-spacing: 1px;
+    }
+
+    .footer-left h3 a {
+        text-decoration: none;
+        color: #fff;
+        font-weight: 700;
+    }
+
+    .footer-left h3 a span {
+        color: #d017c7;
+        text-shadow: 0 0 15px rgba(208, 23, 199, 0.5);
+    }
+
+    .footer-left p {
+        line-height: 1.6;
+        color: #8892b0;
+    }
+
+    .footermiddle h4, .footer-right h4 {
+        color: #fff;
+        font-size: 1.1rem;
+        margin-bottom: 20px;
+        margin-top: 0;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .footermiddle ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .footermiddle ul li {
+        margin-bottom: 12px;
+    }
+
+    .footer-left-links a {
+        text-decoration: none;
+        color: #b0b0b0;
+        transition: all 0.3s ease;
+        display: inline-block;
+    }
+
+    .footer-left-links a:hover {
+        color: #d017c7;
+        transform: translateX(5px); /* Schuift iets op naar rechts */
+        text-shadow: 0 0 8px rgba(208, 23, 199, 0.4);
+        text-decoration: none;
+    }
+
+    /* --- Nieuwsbrief Formulier --- */
+    .footer-right p {
+        margin-bottom: 20px;
+    }
+
+    .email-box {
+        display: flex;
+        align-items: center;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 50px; /* Pill shape */
+        padding: 5px;
+        transition: border-color 0.3s;
+        max-width: 350px;
+    }
+
+    .email-box:focus-within {
+        border-color: #d017c7;
+        box-shadow: 0 0 15px rgba(208, 23, 199, 0.2);
+    }
+
+    .email {
+        background: transparent;
+        border: none;
+        color: white;
+        padding: 10px 20px;
+        flex-grow: 1;
+        outline: none;
+        font-family: inherit;
+    }
+
+    .email::placeholder {
+        color: rgba(255, 255, 255, 0.4);
+    }
+
+    .email-btn {
+        background: linear-gradient(135deg, #441592, #d017c7);
+        border: none;
+        color: white;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.2s, box-shadow 0.2s;
+        margin-right: 2px;
+    }
+
+    .email-btn:hover {
+        transform: scale(1.1);
+        box-shadow: 0 0 15px #d017c7;
+    }
+
+    .bx {
+        font-size: 18px; /* Iets groter icon */
+    }
+
+    /* --- Copyright Balk --- */
+    .last_footer {
+        text-align: center;
+        padding: 20px;
+        background: rgba(0, 0, 0, 0.3);
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        font-size: 0.8rem;
+        color: #666;
+    }
+   @media (max-width: 900px) {
+    
+    .sec-footer {
+      flex-direction: column; 
+      align-items: center;    
+      text-align: center;     
+      gap: 40px;              
+    }
+    .footermiddle ul {
+      text-align: center;    
+    }
+
+    .footer-left, .footermiddle, .footer-right {
+      width: 100%;           
+      max-width: 400px;
+    }
+
+    .email-box {
+      justify-content: center; 
+    }
+  }

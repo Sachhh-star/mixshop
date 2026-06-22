@@ -1,0 +1,224 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.main-abtus h3 {
+  color: rgb(255, 255, 255);
+  text-shadow: 0 3px 10px #ffff;
+  font-family: "Inter", sans-serif;
+  text-align: center;
+  background-color:transparent; 
+  backdrop-filter: blur(5px);
+  /* rgba(49, 41, 49, 0.326) */
+  width: 30%;
+  margin: auto;
+  padding: 10px;
+  font-size: 40px;
+  border-radius: 999px;
+  /* padding-left: 1rem;
+  padding-right: 1rem; */
+  /* box-shadow: 0 0 5px #ffffff; */
+  /* border-color: rgba(34, 33, 35, 0.5); */
+  letter-spacing: 0.05em;
+  margin-bottom: 1.5rem;
+}
+.main-abtus h1 {
+  font-family: "Science Gothic", sans-serif;
+  text-align: center;
+
+  /* color: transparent; */
+  margin-bottom: 1.5rem;
+}
+.main-abtus span {
+  color: aquamarine;
+  text-shadow: 0 0 10px aquamarine;
+}
+
+.hover-abtus {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #00000092;
+  border-radius: 0 0 35px 35px;
+}
+
+.letter-abtus {
+  text-align: center;
+  color: white;
+}
+
+/* .hover-abtus {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 600px;
+  align-items: center;
+  justify-content: center;
+  background-color: #00000092;
+  border-radius: 0 0 35px 35px;
+} */
+.main-abtus p {
+  font-family: "Montserrat", sans-serif;
+  font-weight:700 ;
+}
+.main-abtus {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  /* height: 600px; */
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 7px #474749;
+  border-radius: 0 0 35px 35px;
+  background-image: url(teamFoto/backg.png);
+}
+.abtus-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  padding: 120px 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+}
+.abtus-left h2 {
+  font-family: "Science Gothic", sans-serif;
+  font-size: 50px;
+  text-shadow: 0 0 12px rgba(0, 255, 255, 0.6);
+}
+.abtus-left h2 span {
+  color: aqua;
+}
+.abtus-left p {
+  font-family: "Roboto", sans-serif;
+  text-align: center;
+  font-size: 20px;
+}
+.foto {
+  width: 100%;
+  max-width: 500px;
+  align-items: center;
+  flex-direction: column;
+  border: 1px solid #ffffff32;
+  border-radius: 8px;
+  transition: all 0.7s;
+}
+.foto:hover{
+  transform:rotate(2deg);
+  box-shadow: 0 20px 50px white;
+}
+.abtus {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 250px;
+}
+.abtus-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.abtus-left h2 {
+  transition: all 0.7s;
+}
+.abtus-left h2:hover {
+  text-shadow: 0 0 5px 5px;
+  transform: translateY(-5px);
+}
+.team-text {
+  color: #ffffff;
+  font-size: 25px;
+}
+.team-text h2 span {
+  color: aqua;
+}
+.team-text h2 {
+  text-align: center;
+  font-family: "Science Gothic", sans-serif;
+}
+.team {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 40px;
+  padding: 40px 20px;
+ 
+  margin: 0 auto 80px;
+  color: #ffffff;
+  font-family: "Roboto", sans-serif;
+}
+.card-team{
+  width: 268px;
+  background-color: #9494942f;
+  border: 1px solid #9494942f ;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.7s;
+}
+.card-team:hover {
+  box-shadow: 0 0 7px 3px;
+  transform: translateY(-5px);
+}
+.card-team img {
+  /* width: 10; */
+  border-radius: 0 0 5px;
+  overflow: hidden;
+}
+.card-info {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 25px;
+  align-items: center;
+}
+.img-card {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  
+  display: block;
+}
+/* @media (max-width: 800px) {
+  .abtus-left {
+    width: 80vw;
+  }
+  .foto {
+    display: none;
+  }
+} */
+@media (max-width: 1200px) {
+  .abtus {
+    flex-direction: column;
+    padding: 60px 20px;
+    text-align: center;
+  }
+
+  .abtus-left {
+    align-items: center;
+    max-width: 500px;
+  }
+
+  .abtus-left p {
+    text-align: center;
+  }
+
+  .abtus-right {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .foto {
+    max-width: 100%;
+  }
+}
